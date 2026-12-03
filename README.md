@@ -7,6 +7,9 @@ Nhóm 1–3 người · 105 phút trong buổi · nộp 12:45–13:00.
 
 ![Task, environment, model, verifier, dataset; thử lừa verifier trước](assets/lab19-loop.svg)
 
+## Bài làm nhóm Phoenix
+[Bài làm nhóm Phoenix · Đọc đơn tiếng Việt và xuất kho FEFO](src/README.md)
+
 ## Hai phần
 
 1. **Environment.** Một chỗ để model làm việc, và code biết thế nào là đúng.
